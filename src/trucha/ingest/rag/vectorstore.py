@@ -1,0 +1,1 @@
+"""Almacenaje de los vectores en la base de datos."""
